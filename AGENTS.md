@@ -8,7 +8,7 @@ Official Java SDK for the PayZu Conta Hub API: Pix charges, deposits, withdrawal
 <dependency>
   <groupId>br.com.payzu</groupId>
   <artifactId>payzu-hub</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 

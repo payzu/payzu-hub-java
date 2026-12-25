@@ -5,7 +5,7 @@
     <artifactId>payzu-hub</artifactId>
     <packaging>jar</packaging>
     <name>payzu-hub</name>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <url>https://docs.payzu.com.br</url>
     <description>SDK oficial Java da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks.</description>
     <scm>
